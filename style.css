@@ -1,0 +1,692 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: #191919;
+}
+
+h1{
+    color: white;
+    font-size: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1:hover{
+    text-shadow: 1px 1px 1px rgb(0, 35, 190);
+}
+.lohead{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header{
+    max-width: 100%;
+    min-width: 300px;
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 3px solid rgb(0, 23, 128);
+    align-items: center;
+    background-color: black;
+}
+.car_logo{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.navhead{
+    font-size: 30px;
+    text-decoration: none;
+    color: white;
+    transition: 350ms;
+    cursor: pointer;
+}
+.navhead:hover{
+    transform: scale(1.1);
+    text-shadow: 1px 1px 1px rgb(0, 35, 190);
+}
+.navhead1{
+    font-size: 26px;
+    text-decoration: none;
+    color: rgb(0, 36, 194);
+    transition: 350ms;
+    cursor: pointer;
+}
+.navhead1:hover{
+    transform: scale(1.1);
+    text-shadow: 1px 1px 1px rgb(0, 35, 190);
+}
+.btn1{
+    text-decoration: none;
+    color: white;
+}
+.btn{
+    width: 130px;
+    height: 56px;
+    border: 2px solid rgb(0, 23, 128);
+    color: white;
+    transition: 350ms;
+    cursor: pointer;
+    font-size: 27px;
+    border-radius: 10px;
+    background-color: #191919;
+}
+.btn:hover{
+    transform: scale(1.13);
+    background-color: rgb(0, 23, 128);
+}
+.im1{
+    width: 370px;
+    height: 560px;
+    background-image: url(./img/Bitmap.png);
+    color: rgb(197, 197, 197);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    font-family: 'Pacifico';
+    text-shadow: 2px 2px 2px #191919;
+    font-weight: bold;
+    grid-row: span 2;
+    border-radius: 10px;
+}
+.im2{
+    width: 370px;
+    height: 265px;    
+    background-image: url(./img/Image_2.png);
+    color: rgb(197, 197, 197);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    font-weight: bold;
+    font-family: 'Pacifico';
+    text-shadow: 2px 2px 2px #191919;
+    border-radius: 10px;
+}
+.im3{
+    width: 370px;
+    height: 265px;    
+    background-image: url(./img/Bitmap\ \(1\).png);
+    color: rgb(197, 197, 197);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    font-weight: bold;
+    font-family: 'Pacifico';
+    text-shadow: 2px 2px 2px #191919;
+    border-radius: 10px;
+}
+.im4{
+    width: 370px;
+    height: 265px;    
+    background-image: url(./img/Image_4.png);
+    color: rgb(197, 197, 197);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    font-family: 'Pacifico';
+    text-shadow: 2px 2px 2px #191919;
+    font-weight: bold;
+    border-radius: 10px;
+}
+.im5{
+    width: 370px;
+    height: 265px;    
+    background-image: url(./img/Bitmap\ \(2\).png);
+    color: rgb(197, 197, 197);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    font-family: 'Pacifico';
+    text-shadow: 2px 2px 2px #191919;
+    font-weight: bold;
+    border-radius: 10px;
+}
+.btnmain{
+    width: 120px;
+    height: 52px;
+    background-color: #191919;
+    border: 2px solid rgb(0, 23, 128);
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    transition: 350ms;
+    cursor: pointer;
+}
+.btnmain:hover{
+    transform: scale(1.1);
+    background-color: rgb(0, 23, 128);
+}
+main{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    width: 1170px;
+    height: 561px;
+    grid-gap: 20px 20px;
+    margin-top: 50px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* burger menu --------------------------------------------------- */
+.offscreen-menu{
+    background-color: #191919;
+    height: 200px;
+    width: 150px;
+    position: fixed;
+    top: 0;
+    right: -450px;
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    font-size: 15px;
+    transition: .3s ease;
+    border-radius: 20px;
+    border: 1px solid rgb(0, 23, 128);
+}
+  
+.offscreen-menu.active{
+    right: 0;
+}
+  
+.nav{
+    padding: 1rem;
+    display: none;
+    /* background-color: #191919; */
+}
+  
+.ham-menu{
+    height: 50px;
+    width: 50px;
+    margin-left: auto;
+    position: relative;
+}
+  
+.ham-menu span{
+    height: 5px;
+    width: 100%;
+    background-color: rgb(0, 23, 128);
+    position: absolute;
+    border-radius: 25px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% -50%);
+    transition: 600ms;
+}
+  
+.ham-menu span:nth-child(1){
+    top: 25%;
+}
+  
+.ham-menu span:nth-child(3){
+    top: 75%;
+}
+  
+.ham-menu.active span:nth-child(1){
+    top: 50%;
+    transform: rotate(405deg);
+}
+  
+.ham-menu.active span:nth-child(2){
+    opacity: 0;
+}
+  
+.ham-menu.active span:nth-child(3){
+    top: 50%;
+    transform: rotate(-405deg);
+}
+/* burger menu ------------------------------------------------------------ */
+
+.frame{
+    width: 770px;
+    height: 440px;
+    position: relative;
+    background-image: url(./img/Your\ image\ here.png);
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+    align-items: center;
+}
+.frame1{
+    width: 770px;
+    height: 440px;
+    position: relative;
+    background-image: url(./img/Your\ image\ here\ \(1\).png);
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+    align-items: center;
+}
+.frame2{
+    width: 770px;
+    height: 440px;
+    position: relative;
+    background-image: url(./img/Your\ image\ here\ \(2\).png);
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+    align-items: center;
+}
+.frame3{
+    width: 770px;
+    height: 440px;
+    position: relative;
+    background-image: url(./img/Your\ image\ here\ \(3\).png);
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+    align-items: center;
+}
+.frame4{
+    width: 770px;
+    height: 440px;
+    position: relative;
+    background-image: url(./img/Your\ image\ here\ \(4\).png);
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+    align-items: center;
+}
+.framein{
+    width: 730px;
+    height: 249px;
+    position: absolute;
+    background-color: #191919;
+    border-radius: 10px;
+    color: white;
+    bottom: -120px;
+    border: 1px solid rgb(0, 23, 128);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 5px;
+}
+.cont{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    gap: 160px;
+}
+.btframe{
+    width: 70px;
+    height: 30px;
+    border: 1px solid rgb(0, 23, 128);
+    border-radius: 6px;
+    color: white;
+    background-color: #191919;
+    font-size: 15px;
+    transition: 350ms;
+    cursor: pointer;
+}
+.btframe:hover{
+    background-color: rgb(0, 23, 128);
+    transform: scale(1.1);
+}
+.cont1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    width: 270px;
+    height: 2790px;
+}
+.about{
+    width: 270px;
+    height: 429px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.contain2{
+    display: flex;
+    justify-content: space-around;
+    gap: 80px;
+    margin-top: 60px;
+}
+.aboutbtn{
+    width: 270px;
+    height: 50px;
+    border-radius: 5px;
+    font-size: 15px;
+    border: 1px solid rgb(0, 23, 128);
+    background-color: #191919;
+    color: white;
+    transition: 350ms;
+    cursor: pointer;
+}
+.aboutbtn:hover{
+    transform: scale(0.98);
+    background-color: rgb(0, 23, 128);
+}
+.card{
+    width: 270px;
+    min-height: auto;
+    max-height: 1000px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    background: none;
+    gap: 20px;
+}
+.card1{
+    width: 270px;
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.cardbtn{
+    width: 70px;
+    height: 30px;
+    border: 1px solid rgb(0, 23, 128);
+    border-radius: 6px;
+    color: white;
+    background-color: #191919;
+    font-size: 15px;
+    transition: 350ms;
+    cursor: pointer;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+.cardbtn:hover{
+    background-color: rgb(0, 23, 128);
+    transform: scale(1.1);
+}
+.block{
+    background-image: url(./img/Bitmap\ Copy\ 5.png);
+    width: 270px;
+    height: 195px;
+    position: relative;
+}
+.block1{
+    background-image: url(./img/Bitmap\ Copy\ 12.png);
+    width: 270px;
+    height: 195px;
+    position: relative;
+}
+.block2{
+    background-image: url(./img/Bitmap\ Copy\ 13.png);
+    width: 270px;
+    height: 195px;
+    position: relative;
+}
+
+.instaphoto{
+    width: 270px;
+    height: 516px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.insta{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.instabtn{
+    width: 270px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #191919;
+    border: 1px solid rgb(0, 23, 128);
+    transition: 350ms;
+    cursor: pointer;
+    color: white;
+    align-items: center;
+    font-size: 20px;
+}
+.instabtn:hover{
+    transform: scale(0.98);
+    background-color: rgb(0, 23, 128);
+}
+.Tags{
+    width: 267px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.tag1{
+    width: 70px;
+    height: 30px;
+    border-radius: 3px;
+    font-size: 14px;
+    background-color: #191919;
+    color: white;
+    border: 1px solid rgb(0, 23, 128);
+    transition: 350ms;
+    cursor: pointer;
+}
+.tag1:hover{
+    transform: scale(1.1);
+    background-color: rgb(0, 23, 128);
+}
+.tag2{
+    width: 150px;
+    height: 30px;
+    border-radius: 3px;
+    font-size: 14px;
+    background-color: #191919;
+    color: white;
+    border: 1px solid rgb(0, 23, 128);
+    transition: 350ms;
+    cursor: pointer;
+}
+.tag2:hover{
+    transform: scale(1.1);
+    background-color: rgb(0, 23, 128);
+}
+.gegins{
+    width: 270px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+.put{
+    width: 270px;
+    height: 50px; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.user{
+    width: 270px;
+    height: 50px;  
+    border-radius: 5px;
+    border: 1px solid rgb(0, 23, 128);
+    color:white;
+    background-color: #191919;
+}
+.signbtn{
+    width: 270px;
+    height: 50px;
+    border-radius: 3px;
+    background-color: #191919;
+    border: 1px solid rgb(0, 23, 128);
+    border-radius: 5px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 350ms;
+}
+.signbtn:hover{
+    transform: scale(0.98);
+    background-color: rgb(0, 23, 128);
+}
+
+
+@media (max-width:837px) {
+    .nav{
+        display: flex;
+    }
+    .offscreen-menu{
+        display: flex;
+    }
+    .navhead{
+        display: none;
+    }
+    main{
+        grid-template-columns: auto auto;
+        width: 526px;
+        height: 600px;
+        grid-gap: 10px;
+    }
+    .im1{
+        width: 259px;
+        height: 392px;
+    }
+    .im2{
+        width: 259px;
+        height: 185px;
+    }
+    .im3{
+        width: 259px;
+        height: 185px;
+    }
+    .im4{
+        width: 259px;
+        height: 185px;
+    }
+    .im5{
+        width: 259px;
+        height: 185px;
+    }
+    .btn{
+        display: none;
+    }
+}
+@media (max-width: 1175px) {
+    .contain2{
+        gap: 10px;
+    }
+}
+@media (max-width:1075px) {
+    .contain2{
+        flex-direction: column;
+        gap: 160px;
+        align-items: center;
+    }
+    .BMW{
+        margin-top: 50px;
+    }
+}
+@media (max-width:547px) {
+    .im1{
+        width: 168px;
+        height: 254px;
+    }
+    .im2{
+        width: 168px;
+        height: 118px;
+    }
+    .im3{
+        width: 168px;
+        height: 118px;
+    }
+    .im4{
+        width: 168px;
+        height: 118px;
+    }
+    .im5{
+        width: 168px;
+        height: 118px;
+    }
+    main{
+        grid-template-columns: auto auto;
+        width: 289px;
+        height: 330px;
+        grid-gap: 5px;
+        font-size: 7px;
+        color: white;
+    }
+    .btnmain{
+        width: 72px;
+        height: 30px;
+        border-radius: 5px;
+        font-size: 12px;
+    }
+}
+@media (max-width:436px) {
+    header{
+        justify-content: center;
+    }
+}
+@media (max-width:788px) {
+    .frame{
+        width: 462px;
+        height: 264px;
+    }
+    .frame1{
+        width: 462px;
+        height: 264px;
+    }
+    .frame2{
+        width: 462px;
+        height: 264px;
+    }
+    .frame3{
+        width: 462px;
+        height: 264px;
+    }
+    .frame4{
+        width: 462px;
+        height: 264px;
+    }
+    .framein{
+        width: 438px;
+        height: 149px;
+        font-size: 14px;
+    }
+}
+@media (max-width: 483px) {
+    .frame{
+        width: 346px;
+        height: 198px;
+    }
+    .frame1{
+        width: 346px;
+        height: 198px;
+    }
+    .frame2{
+        width: 346px;
+        height: 198px;
+    }
+    .frame3{
+        width: 346px;
+        height: 198px;
+    }
+    .frame4{
+        width: 346px;
+        height: 198px;
+    }
+    .framein{
+        width: 332px;
+        height: 113px;
+        font-size: 10px;
+    }
+}
